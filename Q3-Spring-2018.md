@@ -21,7 +21,7 @@ Art: Menus/Ship concepts/Models
 Week 4
 Game demo (Full battle functionality, Player Controlled Ship AI, Skills/Customization, VR/AR have a smooth interaction)
 VR: Polish ship controls, reintegration with networking
-AR: Skills (Abilities/Skillshots, buffs)
+AR: Polishing fleet controls/Skills (Abilities/Skillshots, buffs)
 Art: Out of battle concepts/Ship concepts/Models
 
 Week 5
@@ -31,18 +31,18 @@ Art: Ship concepts/Models
 
 Week 6
 VR: Out of battle customizations/Interactions
-AR: 
+AR: Player choices and upgrades
 Art: Ship Ability/Ship concepts/Models
 
 Week 7
 VR: Out of battle customizations/Interactions/Improvements to single player gameplay (enemies)
-AR:
+AR: World building/tying both players' interactions into a cohesive game
 Art: Ship Ability/Environments/Ship concepts/Models
 
 Week 8
 Mobile builds shipped/Stable VR build exists
 VR: Improvements to single player gameplay (enemies)
-AR:
+AR: Tweaks and polishing
 Art: Polish App Controls/Environments/Promotional Materials
 
 Week 9
