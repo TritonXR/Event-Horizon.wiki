@@ -1,5 +1,6 @@
 Welcome to the Event-Horizon wiki!
 
+**Original Project Proposal**
 This is a AR/VR multiplayer spaceship tactical board game. Where AR provides a tactical view for commanders while VR provides an immersive gameplay for individual fighter pilots. By combining the actions of both into one battle, this creates an immersive world and gameplay that can be enjoyed together in a social setting.
 
 Recall one of the famous tropes of science fiction movies - high ranking officers - space ship captains and admirals standing around a holographic table, planning out moves in a battle from the bridge of their command ship, tension mounting as the battle rages around them. In the era of the first person shooter this level of scale and power has not yet been fully replicated. Two of the main limiting factors for this are presentation - a 2D monitor has a much different than a board game does for example, and scale - at the large scale a battles like these have, the individual units matter less, which detracts from the high stakes of this scenario.
